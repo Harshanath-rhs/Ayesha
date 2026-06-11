@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sudu Menika 💕</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Cormorant+Infant:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Floating hearts background -->
+  <div id="hearts-bg"></div>
+
+  <!-- ========== WRONG ANSWER OVERLAY ========== -->
+  <div class="screen" id="screen-wrong">
+    <div class="card wrong-card">
+      <div class="emoji-top">😅💔</div>
+      <h1 class="wrong-title">Wrong answer!<br>Try again... 🥺</h1>
+      <p class="wrong-sub">That's not the right answer, Menika 😤<br>You know what the right one is! 💕</p>
+      <div class="btn-area" style="justify-content:center;">
+        <button class="btn try-btn" onclick="tryAgain()">Try Again 💗</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========== SCREEN 1 ========== -->
+  <div class="screen active" id="screen-1">
+    <div class="card">
+      <div class="emoji-top">💖</div>
+      <h1 class="question">Sudu Menika,<br>do you love me? 🥺</h1>
+      <div class="btn-area">
+        <button class="btn yes-btn" onclick="yesExplode(this, 'screen-2')">Yes 💗</button>
+        <button class="btn no-btn"  onclick="clickedNo('screen-1')">No 🙈</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========== SCREEN 2 ========== -->
+  <div class="screen" id="screen-2">
+    <div class="card">
+      <div class="emoji-top">🥹🥰😘</div>
+      <h1 class="message">I love you so much, pana 🥹🥰😘</h1>
+      <p class="sub-question">Will you delete your fake FB account,<br>Wastuwa? 😤💔</p>
+      <div class="btn-area">
+        <button class="btn yes-btn" onclick="yesExplode(this, 'screen-3')">Yes! 💫</button>
+        <button class="btn no-btn"  onclick="clickedNo('screen-2')">No 😶</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========== SCREEN 3 ========== -->
+  <div class="screen" id="screen-3">
+    <div class="card">
+      <div class="emoji-top">🌸✨</div>
+      <h1 class="question">Amazing, darling! 🥰<br>Shall we create a new FB account<br>with your real name &amp; real profile photo? 📸</h1>
+      <div class="btn-area">
+        <button class="btn yes-btn" onclick="yesExplode(this, 'screen-4')">Okay 💝</button>
+        <button class="btn no-btn"  onclick="clickedNo('screen-3')">No 🙊</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========== SCREEN 4 ========== -->
+  <div class="screen" id="screen-4">
+    <div class="card">
+      <div class="emoji-top">💞</div>
+      <h1 class="question">Shall we put our<br>relationship on FB? 💑</h1>
+      <div class="btn-area">
+        <button class="btn yes-btn" onclick="yesExplode(this, 'screen-5')">Sure! 💍</button>
+        <button class="btn no-btn"  onclick="clickedNo('screen-4')">No 😅</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========== SCREEN 5 ========== -->
+  <div class="screen" id="screen-5">
+    <div class="card">
+      <div class="emoji-top">⏰💕</div>
+      <h1 class="question">Will you do all of this<br>today? 🌹</h1>
+      <div class="btn-area">
+        <button class="btn yes-btn" onclick="yesExplode(this, 'screen-final')">Yes, today! 🥳</button>
+        <button class="btn no-btn"  onclick="clickedNo('screen-5')">No 😬</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========== FINAL SCREEN ========== -->
+  <div class="screen" id="screen-final">
+    <div class="card final-card">
+      <div class="emoji-top">💖💖💖</div>
+      <h1 class="final-message">I love you so much,<br>Menika. 💕<br>You are my soul. 🌸</h1>
+      <div class="couple-photo-wrap">
+        <img src="image1.png" alt="Us 💕" class="couple-photo" />
+        <div class="photo-glow"></div>
+      </div>
+      <p class="final-sub">Forever &amp; Always 💍🌹✨</p>
+      <p class="tagline">Harshanath &amp; Ayesha 💕</p>
+    </div>
+  </div>
+
+  <!-- Heart explosion canvas -->
+  <canvas id="heart-canvas"></canvas>
+
+  <script src="script.js"></script>
+</body>
+</html>
